@@ -10,9 +10,9 @@ Instead of blindly dumping periodic screenshots into context or locking you into
 
 ```mermaid
 flowchart LR
-    Agent["Outer AI Agent (Claude / Gemini / GPT / Local)"] -->|1. video_index| CPU["CPU Event Radar (OpenCV diff + Scene Cuts + Audio RMS, 0 GPU tokens)"]
-    CPU -->|Candidate Windows + Timestamps| Agent
-    Agent -->|2. video_read(start, end, fps)| Router["Pluggable Backend Router"]
+    Agent["Outer AI Agent (Claude / Gemini / GPT / Local)"] -->|"1. video_index"| CPU["CPU Event Radar (OpenCV diff + Scene Cuts + Audio RMS, 0 GPU tokens)"]
+    CPU -->|"Candidate Windows + Timestamps"| Agent
+    Agent -->|"2. video_read(start, end, fps)"| Router["Pluggable Backend Router"]
     Router --> B1["Colab / vLLM-Omni (Qwen2.5-Omni / Qwen3-Omni)"]
     Router --> B2["Gemini API (Native Video+Audio)"]
     Router --> B3["OpenAI API (gpt-6.3-astra)"]
