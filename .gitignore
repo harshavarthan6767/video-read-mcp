@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+bench_cache/
+needle_clips/
+results/
+results_dry_run/
+*.mp4
+!assets/demos/*.mp4
+*.webm
+*.avi

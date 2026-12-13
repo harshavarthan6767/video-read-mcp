@@ -1,0 +1,47 @@
+{
+  "description": "Track C Needle-in-a-Video localization manifest. Replace or append entries with your own clips and ground-truth timestamps.",
+  "clips": [
+    {
+      "video_id": "needle_01",
+      "video_path": "needle_clips/needle_01.mp4",
+      "start_sec": 3.0,
+      "end_sec": 4.2,
+      "question": "At what exact timestamp (in seconds) does the blue square flash RED and display 'TARGET_EVENT'?"
+    },
+    {
+      "video_id": "needle_02",
+      "video_path": "needle_clips/needle_02.mp4",
+      "start_sec": 8.0,
+      "end_sec": 9.2,
+      "question": "At what exact timestamp (in seconds) does the screen turn GREEN and display 'TARGET_EVENT'?"
+    },
+    {
+      "video_id": "needle_03",
+      "video_path": "needle_clips/needle_03.mp4",
+      "start_sec": 5.5,
+      "end_sec": 6.7,
+      "question": "At what exact timestamp (in seconds) does the indicator flash YELLOW and show 'TARGET_EVENT'?"
+    },
+    {
+      "video_id": "needle_04",
+      "video_path": "needle_clips/needle_04.mp4",
+      "start_sec": 10.5,
+      "end_sec": 11.7,
+      "question": "At what exact timestamp (in seconds) does the circle switch to MAGENTA with 'TARGET_EVENT'?"
+    },
+    {
+      "video_id": "needle_05",
+      "video_path": "needle_clips/needle_05.mp4",
+      "start_sec": 2.0,
+      "end_sec": 3.2,
+      "question": "At what exact timestamp (in seconds) does the target flash CYAN with 'TARGET_EVENT'?"
+    },
+    {
+      "video_id": "needle_06",
+      "video_path": "needle_clips/needle_06.mp4",
+      "start_sec": 7.0,
+      "end_sec": 8.2,
+      "question": "At what exact timestamp (in seconds) does the banner flash ORANGE with 'TARGET_EVENT'?"
+    }
+  ]
+}

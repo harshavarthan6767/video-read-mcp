@@ -1,0 +1,12 @@
+huggingface-hub>=0.24.0
+pyarrow>=15.0.0
+requests>=2.31.0
+opencv-python>=4.9.0
+pillow>=10.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+transformers>=4.51.0
+accelerate>=1.0.0
+bitsandbytes>=0.45.0
+qwen-omni-utils[decord]
+openai>=1.60.0

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-read-mcp"
+version = "0.1.0"
+description = "Backend-agnostic MCP server for agentic video perception: deterministic CPU Event Radar (video_index) + Astra-style video_read(start, end, fps) across Colab/vLLM-Omni, Gemini, OpenAI, and Ollama."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "opencv-python>=4.9.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+gemini = ["google-genai>=1.0.0"]
+openai = ["openai>=1.60.0"]
+all = ["google-genai>=1.0.0", "openai>=1.60.0"]
+dev = [
+    "pytest>=8.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+video-read-mcp = "video_read_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
