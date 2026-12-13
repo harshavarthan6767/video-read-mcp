@@ -6,7 +6,6 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-
 from video_read_mcp.indexer import get_video_info, index_video_events
 
 

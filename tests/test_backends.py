@@ -13,7 +13,6 @@ import numpy as np
 import pytest
 import uvicorn
 from fastapi import FastAPI, Request
-
 from video_read_mcp.backends import SUPPORTED_BACKENDS, create_backend
 from video_read_mcp.config import RuntimeConfig
 

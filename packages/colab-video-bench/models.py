@@ -175,6 +175,7 @@ class LocalColabModel(BaseVideoModel):
         TODO: Replace this method if wrapping your own `predict(video_path, prompt, num_frames)`.
         """
         import subprocess
+
         import torch
         from qwen_omni_utils import process_mm_info
 
@@ -256,6 +257,7 @@ class LocalColabModel(BaseVideoModel):
         **kwargs: Any,
     ) -> dict[str, Any]:
         import gc
+
         import torch
 
         has_cuda = torch.cuda.is_available()
@@ -430,6 +432,7 @@ def judge_open_ended(
         return {"skipped": True, "reason": "OPENAI_API_KEY not set"}
 
     import json
+
     from openai import OpenAI
 
     client = OpenAI(api_key=api_key)

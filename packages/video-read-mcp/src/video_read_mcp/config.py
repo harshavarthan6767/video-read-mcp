@@ -7,7 +7,6 @@ import os
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
-
 DEFAULT_CONFIG_PATH = Path.home() / ".config" / "video-read-mcp" / "config.json"
 
 
